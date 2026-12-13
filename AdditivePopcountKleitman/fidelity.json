@@ -1,0 +1,120 @@
+{
+  "schema_version": 2,
+  "target": "AdditivePopcountKleitman",
+  "spec_module": "Challenge",
+  "sources_sha256": "4f14fc220858e4a724a8caef4237468581de4650d9edc49f6f52fb09e2bd3b27",
+  "verdict": "PASS",
+  "scope": {
+    "claims_total": 9,
+    "claims_exact_in_lean": 9,
+    "claims_external_compute_scale": 0,
+    "audited_public_declarations": "11 explicitly queried public declarations across Defs.lean (2 definitions) and Basic.lean (9 compared theorems)",
+    "lean_files": 7,
+    "sanity_public_theorems": 11,
+    "summary": "All 5 of 5 (100%) main results (C01 through C04 and C06) and 9 of 9 (100%) total claims (C01 through C09) are proved exact in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
+  },
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "For every natural number $k \\in \\mathbb{N}$ with $4 \\le k$ and every finite subset `S : Finset ℕ` with $\\forall x \\in S,\\ x < 2^k$ satisfying `IsPop3SumClique S`, we have `S.card ≤ 2 * k`.",
+      "lean_theorem": "AdditivePopcountKleitman.additive_popcount_three_kleitman",
+      "lean_statement_sha256": "e22605e3b775c913d23206b5129343f137c5f62cb72273782a4ba075b8a52cd4",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.additive_popcount_three_kleitman_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "For every natural number $k \\in \\mathbb{N}$ with $4 \\le k$, there exists a finite subset `S : Finset ℕ` such that $\\forall x \\in S,\\ x < 2^k$, `IsPop3SumClique S`, and `S.card = 2 * k`.",
+      "lean_theorem": "AdditivePopcountKleitman.sharpness_family",
+      "lean_statement_sha256": "2e0b47552a65a87c49f3aa9f7cef89038d21a0559767fa07c6b3089b5c696115",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.sharpness_family_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "Closed (zero-binder) threshold-sharpness proposition at $k = 3$: there exists a finite subset `S : Finset ℕ` such that $\\forall x \\in S,\\ x < 2^3$, `IsPop3SumClique S`, and `S.card = 8` (strictly exceeding $2 \\cdot 3 = 6$).",
+      "lean_theorem": "AdditivePopcountKleitman.cutoff_k3_exceeds_six",
+      "lean_statement_sha256": "9e740c8400afbc7ac9ce8a528ab59a0f60ff6994e2283841fad6ddf8a7159f70",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "Closed (zero-binder) carry non-triviality witness at $k = 4$: there exists a finite subset `S : Finset ℕ` such that $\\forall x \\in S,\\ x < 2^4$, `IsPop3SumClique S`, `S.card = 8`, and there exists $x \\in S$ with `binWeight x = 3`.",
+      "lean_theorem": "AdditivePopcountKleitman.carry_extremizer_k4",
+      "lean_statement_sha256": "ad3cb4b478d7d6142a24389da2fe0c02e476ecdac81a1b11e7b4c482dd834e20",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C05",
+      "informal_statement": "Base case $k = 4$: for every finite subset `S : Finset ℕ` with $\\forall x \\in S,\\ x < 2^4$ satisfying `IsPop3SumClique S`, we have `S.card ≤ 8`.",
+      "lean_theorem": "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen",
+      "lean_statement_sha256": "3f96e74088035ecd6faa96bd4cba30c7f9669d8d6baca5757df805bffe29da21",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.pop3_clique_card_le_eight_of_lt_sixteen_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "role": "supporting"
+    },
+    {
+      "claim_id": "C06",
+      "informal_statement": "Unshifted popcount-$\\le 2$ bipartite cross-sum bound: for every $m \\in \\mathbb{N}$ with $3 \\le m$ and all finite subsets `E, O : Finset ℕ` with $\\forall x \\in E,\\ x < 2^m$, $\\forall y \\in O,\\ y < 2^m$, `2 ≤ E.card`, `2 ≤ O.card`, and $\\forall x \\in E,\\ \\forall y \\in O,\\ \\mathrm{binWeight}(x + y) \\le 2$, we have `E.card + O.card ≤ 2 * m + 2`.",
+      "lean_theorem": "AdditivePopcountKleitman.pop2_biclique_card_le",
+      "lean_statement_sha256": "2cbf4d195fce5a1154ce1a7603ec8f0f2315f640c011021e536c50672c9e654f",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.pop2_biclique_card_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C07",
+      "informal_statement": "Shifted popcount-$\\le 2$ bipartite cross-sum bound: for every $m \\in \\mathbb{N}$ with $3 \\le m$ and all finite subsets `E, O : Finset ℕ` with $\\forall x \\in E,\\ x < 2^m$, $\\forall y \\in O,\\ y < 2^m$, `2 ≤ E.card`, `2 ≤ O.card`, and $\\forall x \\in E,\\ \\forall y \\in O,\\ \\mathrm{binWeight}(x + y + 1) \\le 2$, we have `E.card + O.card ≤ 2 * m + 2`.",
+      "lean_theorem": "AdditivePopcountKleitman.pop2_shifted_biclique_card_le",
+      "lean_statement_sha256": "0e4ea33c85f1ce3e4896a65f5402a5fb658035529440856b35c54ac5cfb84c9c",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.pop2_shifted_biclique_card_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "role": "supporting"
+    },
+    {
+      "claim_id": "C08",
+      "informal_statement": "Popcount-$\\le 2$ sum clique bound: for every $k \\in \\mathbb{N}$ with $3 \\le k$ and every finite subset `S : Finset ℕ` with $\\forall x \\in S,\\ x < 2^k$ such that $\\forall a \\in S,\\ \\forall b \\in S,\\ a \\neq b \\to \\mathrm{binWeight}(a + b) \\le 2$, we have `S.card ≤ k + 1`.",
+      "lean_theorem": "AdditivePopcountKleitman.pop2_clique_card_le",
+      "lean_statement_sha256": "668026197914c8e0ff2113039382de3aac85d7e0e82b8e25dcbc911aab06fde9",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.pop2_clique_card_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "role": "supporting"
+    },
+    {
+      "claim_id": "C09",
+      "informal_statement": "Shifted popcount-$\\le 3$ sum clique bound: for every $m \\in \\mathbb{N}$ with $4 \\le m$ and every finite subset `O : Finset ℕ` with $\\forall y \\in O,\\ y < 2^m$ such that $\\forall a \\in O,\\ \\forall b \\in O,\\ a \\neq b \\to \\mathrm{binWeight}(a + b + 1) \\le 3$, we have `O.card ≤ m + 4`.",
+      "lean_theorem": "AdditivePopcountKleitman.shifted_pop3_clique_card_le",
+      "lean_statement_sha256": "4ab8024e7f95f5a1a140ba82fae54e8faba390cf557e22b3bf1c3aa1c029db24",
+      "nonvacuous_witness": "AdditivePopcountKleitman.Sanity.shifted_pop3_clique_card_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "role": "supporting"
+    }
+  ],
+  "footgun_signoffs": [],
+  "shipped_source_files": 5
+}

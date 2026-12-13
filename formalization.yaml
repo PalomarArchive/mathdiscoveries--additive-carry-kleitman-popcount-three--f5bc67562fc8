@@ -1,0 +1,182 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)"
+  description: >-
+    Let binWeight(n) denote the sum of base-2 digits of a natural number n.
+    This Lean 4 + Mathlib formalization proves 9 theorems unconditionally in
+    pure kernel: for every k >= 4 and every finite subset S of [0, 2^k) such
+    that binWeight(a + b) <= 3 for all distinct a, b in S under ordinary
+    integer addition (including binary carries), |S| <= 2k; exact universal
+    sharpness |S| = 2k for every k >= 4; threshold sharpness at k = 3
+    ({0, ..., 7} has size 8 > 6); a k = 4 carry-cancellation extremizer of
+    size 8 containing 7 (binWeight 7 = 3); the k = 4 pairing-involution base
+    case; coupled unshifted and shifted popcount-<= 2 bipartite cross-sum
+    bounds |E| + |O| <= 2m + 2 for E, O subseteq [0, 2^m) with |E| >= 2 and
+    |O| >= 2 (m >= 3); the popcount-<= 2 clique bound |S| <= k + 1 (k >= 3);
+    and the shifted popcount-<= 3 bound |O| <= m + 4 (m >= 4).
+    https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05D05", "11A63", "11B75"]
+
+sources:
+  - title: "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three"
+    type: paper
+    location: "https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On a combinatorial conjecture of Erdős"
+    authors:
+      - "Daniel J. Kleitman"
+    id: "doi:10.1016/s0021-9800(66)80027-3"
+    type: paper
+    location: "https://doi.org/10.1016/S0021-9800(66)80027-3"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. Combinatorial Theory 1(2) (1966), 209-214, Zbl 0148.01105. Classical diametric theorem for the binary hypercube under XOR Hamming distance (Crossref metadata verified; theorem statement checked as stated in Huang-Klurman-Pohoata 2018 Theorem 1.1 and Liao-Liu-Yan 2025 Theorem 1.1; 1966 Elsevier journal full text paywalled, unread)."
+  - title: "On the digits of sumsets"
+    authors:
+      - "Christian Mauduit"
+      - "Joël Rivat"
+      - "András Sárközy"
+    id: "doi:10.4153/cjm-2016-007-2"
+    type: paper
+    location: "https://doi.org/10.4153/CJM-2016-007-2"
+    relationship: background
+    author_endorsement: n/a
+    note: "Canad. J. Math. 69(3) (2017), 595-612, Zbl 1439.11028. Contextual background (initially abstract-screened; primary CJM publisher PDF subsequently read: Abstract, Section 1, Theorem A, Conjecture 1.1) on binary digit sums of dense sumsets in the asymptotic regime."
+  - title: "On the distribution of the sum of digits of sums a+b"
+    authors:
+      - "Christian Mauduit"
+      - "Joël Rivat"
+      - "András Sárközy"
+    id: "doi:10.1007/s11139-017-9977-3"
+    type: paper
+    location: "https://doi.org/10.1007/s11139-017-9977-3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Ramanujan J. 49(1) (2019), 55-73, Zbl 1472.11047. Contextual background (Crossref/zbMATH metadata and abstract verified; paywalled Springer journal full text unread) establishing a Gaussian CLT for s_2(a + b) on dense subsets."
+  - title: "On subsets of the hypercube with prescribed Hamming distances"
+    authors:
+      - "Hao Huang"
+      - "Oleksiy Klurman"
+      - "Cosmin Pohoata"
+    id: "arXiv:1812.05989"
+    type: paper
+    location: "https://arxiv.org/abs/1812.05989"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1812.05989v1 (2018). Contextual background (initially abstract-screened; primary arXiv PDF subsequently read: Abstract, Section 1, Theorems 1.1-1.2) on Kleitman's 1966 diametric theorem for XOR Hamming distance."
+  - title: "Isodiametric inequality for vector spaces"
+    authors:
+      - "J. Liao"
+      - "H. Liu"
+      - "G. Yan"
+    id: "arXiv:2503.19239"
+    type: paper
+    location: "https://arxiv.org/abs/2503.19239"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2503.19239v1 (2025). Contextual background (initially abstract-screened; primary arXiv PDF subsequently read: Abstract, Section 1, Theorems 1.1-1.2) on q-analogs of Kleitman's diametric theorem over vector spaces."
+  - title: "The Tu--Deng Conjecture holds almost surely"
+    authors:
+      - "Lukas Spiegelhofer"
+      - "Michael Wallner"
+    id: "doi:10.37236/7178"
+    type: paper
+    location: "https://doi.org/10.37236/7178"
+    relationship: background
+    author_endorsement: n/a
+    note: "Electron. J. Combin. 26(1) (2019), #P1.28 (arXiv:1707.07945v2, 22 pp.). Contextual background (initially abstract-screened; published metadata verified and primary arXiv PDF subsequently read: Abstract, Section 1, Conjectures TD and C, main theorem statement) on binary weights of modular sums connected to the Cusick and Tu-Deng conjectures."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 9 Palomar Comparator specification sorry placeholders). Proves all 9 of 9 compared claims (5 of 5 main results: C01-C04 and C06; 11 explicitly queried public declarations audited in Verify.lean) unconditionally in pure-kernel Lean 4."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 9 of 9 compared theorems (5 of 5 main results: C01-C04 and C06) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via AdditivePopcountKleitman/Verify.lean and AdditivePopcountKleitman/Sanity.lean (11 explicitly queried public declarations in Verify.lean; 11 public Sanity theorems covering both public definitions and all 7 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 9 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in AdditivePopcountKleitman/fidelity.json maps all 9 formal Lean theorem statements against their informal mathematical statements, together with the seven hypothesis-satisfiability witness references (and an empty footgun_signoffs list, as no specification footguns were flagged). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "AdditivePopcountKleitman"
+  statements:
+    - source: "C01 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.additive_popcount_three_kleitman"
+      module: "Challenge"
+      status: proved
+      note: "Main theorem: every popcount-<= 3 sum clique S subseteq [0, 2^k) (k >= 4) satisfies |S| <= 2k."
+    - source: "C02 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.sharpness_family"
+      module: "Challenge"
+      status: proved
+      note: "Universal sharpness: for every k >= 4, there exists a popcount-<= 3 sum clique in [0, 2^k) of exact size 2k."
+    - source: "C03 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.cutoff_k3_exceeds_six"
+      module: "Challenge"
+      status: proved
+      note: "Threshold sharpness at k = 3: {0, 1, ..., 7} is a popcount-<= 3 sum clique in [0, 2^3) of size 8 > 6."
+    - source: "C04 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.carry_extremizer_k4"
+      module: "Challenge"
+      status: proved
+      note: "Carry non-triviality at k = 4: there exists an 8-element popcount-<= 3 sum clique in [0, 2^4) containing an element of binary weight 3 (witnessed by {0, 1, 2, 3, 4, 5, 7, 9})."
+    - source: "C05 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen"
+      module: "Challenge"
+      status: proved
+      note: "Base case k = 4: every popcount-<= 3 sum clique in [0, 2^4) has size at most 8."
+    - source: "C06 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.pop2_biclique_card_le"
+      module: "Challenge"
+      status: proved
+      note: "Unshifted popcount-<= 2 bipartite cross-sum bound: |E| + |O| <= 2m + 2 for E, O subseteq [0, 2^m) (m >= 3, |E|, |O| >= 2)."
+    - source: "C07 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.pop2_shifted_biclique_card_le"
+      module: "Challenge"
+      status: proved
+      note: "Shifted popcount-<= 2 bipartite cross-sum bound: |E| + |O| <= 2m + 2 for binWeight(x + y + 1) <= 2 (m >= 3, |E|, |O| >= 2)."
+    - source: "C08 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.pop2_clique_card_le"
+      module: "Challenge"
+      status: proved
+      note: "Popcount-<= 2 sum clique bound: every popcount-<= 2 sum clique in [0, 2^k) (k >= 3) has size at most k + 1."
+    - source: "C09 (Challenge.lean)"
+      lean: "AdditivePopcountKleitman.shifted_pop3_clique_card_le"
+      module: "Challenge"
+      status: proved
+      note: "Shifted popcount-<= 3 sum clique bound: every subset O subseteq [0, 2^m) (m >= 4) with binWeight(a + b + 1) <= 3 on distinct pairs satisfies |O| <= m + 4."

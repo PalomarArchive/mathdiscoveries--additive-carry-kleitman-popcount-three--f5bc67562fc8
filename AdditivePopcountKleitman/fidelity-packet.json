@@ -1,0 +1,67 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "AdditivePopcountKleitman.IsPop3SumClique",
+      "type": "Finset ℕ → Prop",
+      "value": "fun (S : Finset ℕ) => ∀ a ∈ S, ∀ b ∈ S, a ≠ b → AdditivePopcountKleitman.binWeight (a + b) ≤ 3"
+    },
+    {
+      "kind": "def",
+      "name": "AdditivePopcountKleitman.binWeight",
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => (Nat.digits 2 n).sum"
+    }
+  ],
+  "footguns": [],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "AdditivePopcountKleitman.additive_popcount_three_kleitman",
+      "statement": "∀ (k : ℕ), 4 ≤ k → ∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) → AdditivePopcountKleitman.IsPop3SumClique S → S.card ≤ 2 * k",
+      "statement_sha256": "e22605e3b775c913d23206b5129343f137c5f62cb72273782a4ba075b8a52cd4"
+    },
+    {
+      "name": "AdditivePopcountKleitman.carry_extremizer_k4",
+      "statement": "∃ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ 4) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 8 ∧ ∃ x ∈ S, AdditivePopcountKleitman.binWeight x = 3",
+      "statement_sha256": "ad3cb4b478d7d6142a24389da2fe0c02e476ecdac81a1b11e7b4c482dd834e20"
+    },
+    {
+      "name": "AdditivePopcountKleitman.cutoff_k3_exceeds_six",
+      "statement": "∃ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ 3) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 8",
+      "statement_sha256": "9e740c8400afbc7ac9ce8a528ab59a0f60ff6994e2283841fad6ddf8a7159f70"
+    },
+    {
+      "name": "AdditivePopcountKleitman.pop2_biclique_card_le",
+      "statement": "∀ (m : ℕ), 3 ≤ m → ∀ (E O : Finset ℕ), (∀ x ∈ E, x < 2 ^ m) → (∀ y ∈ O, y < 2 ^ m) → 2 ≤ E.card → 2 ≤ O.card → (∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y) ≤ 2) → E.card + O.card ≤ 2 * m + 2",
+      "statement_sha256": "2cbf4d195fce5a1154ce1a7603ec8f0f2315f640c011021e536c50672c9e654f"
+    },
+    {
+      "name": "AdditivePopcountKleitman.pop2_clique_card_le",
+      "statement": "∀ (k : ℕ), 3 ≤ k → ∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) → (∀ a ∈ S, ∀ b ∈ S, a ≠ b → AdditivePopcountKleitman.binWeight (a + b) ≤ 2) → S.card ≤ k + 1",
+      "statement_sha256": "668026197914c8e0ff2113039382de3aac85d7e0e82b8e25dcbc911aab06fde9"
+    },
+    {
+      "name": "AdditivePopcountKleitman.pop2_shifted_biclique_card_le",
+      "statement": "∀ (m : ℕ), 3 ≤ m → ∀ (E O : Finset ℕ), (∀ x ∈ E, x < 2 ^ m) → (∀ y ∈ O, y < 2 ^ m) → 2 ≤ E.card → 2 ≤ O.card → (∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y + 1) ≤ 2) → E.card + O.card ≤ 2 * m + 2",
+      "statement_sha256": "0e4ea33c85f1ce3e4896a65f5402a5fb658035529440856b35c54ac5cfb84c9c"
+    },
+    {
+      "name": "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen",
+      "statement": "∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ 4) → AdditivePopcountKleitman.IsPop3SumClique S → S.card ≤ 8",
+      "statement_sha256": "3f96e74088035ecd6faa96bd4cba30c7f9669d8d6baca5757df805bffe29da21"
+    },
+    {
+      "name": "AdditivePopcountKleitman.sharpness_family",
+      "statement": "∀ (k : ℕ), 4 ≤ k → ∃ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 2 * k",
+      "statement_sha256": "2e0b47552a65a87c49f3aa9f7cef89038d21a0559767fa07c6b3089b5c696115"
+    },
+    {
+      "name": "AdditivePopcountKleitman.shifted_pop3_clique_card_le",
+      "statement": "∀ (m : ℕ), 4 ≤ m → ∀ (O : Finset ℕ), (∀ y ∈ O, y < 2 ^ m) → (∀ a ∈ O, ∀ b ∈ O, a ≠ b → AdditivePopcountKleitman.binWeight (a + b + 1) ≤ 3) → O.card ≤ m + 4",
+      "statement_sha256": "4ab8024e7f95f5a1a140ba82fae54e8faba390cf557e22b3bf1c3aa1c029db24"
+    }
+  ]
+}

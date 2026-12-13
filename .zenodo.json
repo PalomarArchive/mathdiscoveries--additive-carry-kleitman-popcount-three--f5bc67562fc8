@@ -1,0 +1,59 @@
+{
+  "upload_type": "software",
+  "title": "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp |S| <= 2k bound for finite subsets S of [0, 2^k) (k >= 4) whose distinct pairs satisfy binWeight(a + b) <= 3 under ordinary integer addition, together with universal 2k sharpness, k = 3 threshold sharpness, k = 4 carry-cancellation extremizer, and coupled popcount-<= 2 bipartite cross-sum bounds. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "combinatorics",
+    "binary digits",
+    "popcount",
+    "sumsets",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0021-9800(66)80027-3",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4153/cjm-2016-007-2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s11139-017-9977-3",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1812.05989",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2503.19239",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.37236/7178",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

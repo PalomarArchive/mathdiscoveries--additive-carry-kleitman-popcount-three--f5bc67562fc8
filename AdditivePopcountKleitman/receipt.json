@@ -1,0 +1,492 @@
+{
+  "status": "PASS",
+  "verify_file": "AdditivePopcountKleitman/Verify.lean",
+  "print_axioms_statements": 11,
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 9,
+    "exact_lean_claims": 9,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 9,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "AdditivePopcountKleitman",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "AdditivePopcountKleitman/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "4f14fc220858e4a724a8caef4237468581de4650d9edc49f6f52fb09e2bd3b27",
+  "per_file_sha256": {
+    "AdditivePopcountKleitman.lean": "4521979cf9d70c90930ea4e7468116f4aeab0b2a99c9db0a4fc7869762ef914c",
+    "AdditivePopcountKleitman/Basic.lean": "ea3acf240ffe58b06c661931b2cf9da4777470ed47531770cec3dbe0e2413c1f",
+    "AdditivePopcountKleitman/Defs.lean": "88f239d8c373047184d1669aaa261a5788350a576b0554f7960a342ae6bb9503",
+    "AdditivePopcountKleitman/Sanity.lean": "83becfb50510c37ffa9885d6449c027a443f03fbb15ca39166a17b37f58e499f",
+    "AdditivePopcountKleitman/Verify.lean": "154d2d4e36984812e3108d92fca4f1ba11137ac98167deba2e2160038a534aa9"
+  },
+  "inputs_sha256": {
+    "AdditivePopcountKleitman/Verify.lean": "154d2d4e36984812e3108d92fca4f1ba11137ac98167deba2e2160038a534aa9",
+    "AdditivePopcountKleitman.lean": "4521979cf9d70c90930ea4e7468116f4aeab0b2a99c9db0a4fc7869762ef914c",
+    "AdditivePopcountKleitman/Basic.lean": "ea3acf240ffe58b06c661931b2cf9da4777470ed47531770cec3dbe0e2413c1f",
+    "AdditivePopcountKleitman/Defs.lean": "88f239d8c373047184d1669aaa261a5788350a576b0554f7960a342ae6bb9503",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "eaa31d3d61d9d5a10696fca2b526a2dacbd6bc0f3904a20c921f1bacdc03602d"
+  },
+  "per_file_code_signatures": {
+    "AdditivePopcountKleitman.lean": {
+      "code_sha256": "69aa94a79b8b09b9a6c3f706e0dc715a45fa83cba8eee810e9f3c750ab58fbb3",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Basic.lean": {
+      "code_sha256": "31a5e4744421476555b84744c2ad119db11595c03ea473f1515588ccfcc3f277",
+      "code_lines": 778,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          139,
+          false,
+          "mod_doc"
+        ],
+        [
+          389,
+          false,
+          "mod_doc"
+        ],
+        [
+          535,
+          false,
+          "mod_doc"
+        ],
+        [
+          535,
+          false,
+          "decl_doc"
+        ],
+        [
+          560,
+          false,
+          "decl_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          622,
+          false,
+          "decl_doc"
+        ],
+        [
+          640,
+          false,
+          "decl_doc"
+        ],
+        [
+          751,
+          false,
+          "decl_doc"
+        ],
+        [
+          762,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Defs.lean": {
+      "code_sha256": "7e286987df876f41e5afcaa2ed274171dc678e51d244a3860a6792c43e1136f8",
+      "code_lines": 10,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Sanity.lean": {
+      "code_sha256": "681357cf2dd9e040b7e3a26f1d02a32019dac490257fc455737e169ac8c5c741",
+      "code_lines": 63,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Verify.lean": {
+      "code_sha256": "64f5f32a153c1f4548237cb406f27b2d81a7f511af804c0b84182df757b8da73",
+      "code_lines": 24,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "eaa31d3d61d9d5a10696fca2b526a2dacbd6bc0f3904a20c921f1bacdc03602d",
+    "lakefile.toml": "48eea8815dcd9f0a57eb427cc3e13315cb38c78db9afd5d02d042ce4e85d9926"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "AdditivePopcountKleitman.Sanity.binWeight_neg",
+      "AdditivePopcountKleitman.Sanity.pop3_clique_card_le_eight_of_lt_sixteen_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.isPop3SumClique_pos",
+      "AdditivePopcountKleitman.Sanity.sharpness_family_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.pop2_biclique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.pop2_shifted_biclique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.pop2_clique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.shifted_pop3_clique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.binWeight_pos",
+      "AdditivePopcountKleitman.Sanity.isPop3SumClique_neg",
+      "AdditivePopcountKleitman.Sanity.additive_popcount_three_kleitman_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 7,
+    "positive_tests": 2,
+    "negative_tests": 2,
+    "errors": []
+  },
+  "declarations_verified": 11,
+  "axioms_stdout_sha256": "ebd4314b1c70ae276a504f5f8e1c8973d906e67fa4eb37956ed672155eeff98b",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "AdditivePopcountKleitman.binWeight": "Nat → Nat",
+      "AdditivePopcountKleitman.IsPop3SumClique": "Finset Nat → Prop",
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": "∀ (k : Nat),   instLENat.le 4 k →     ∀ (S : Finset Nat),       (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 k)) →         AdditivePopcountKleitman.IsPop3SumClique S → instLENat.le S.card (instHMul.hMul 2 k)",
+      "AdditivePopcountKleitman.sharpness_family": "∀ (k : Nat),   instLENat.le 4 k →     Exists fun S =>       And (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 k))         (And (AdditivePopcountKleitman.IsPop3SumClique S) (Eq S.card (instHMul.hMul 2 k)))",
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": "Exists fun S =>   And (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 3))     (And (AdditivePopcountKleitman.IsPop3SumClique S) (Eq S.card 8))",
+      "AdditivePopcountKleitman.carry_extremizer_k4": "Exists fun S =>   And (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 4))     (And (AdditivePopcountKleitman.IsPop3SumClique S)       (And (Eq S.card 8)         (Exists fun x => And (SetLike.instMembership.mem S x) (Eq (AdditivePopcountKleitman.binWeight x) 3))))",
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": "∀ (S : Finset Nat),   (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 4)) →     AdditivePopcountKleitman.IsPop3SumClique S → instLENat.le S.card 8",
+      "AdditivePopcountKleitman.pop2_biclique_card_le": "∀ (m : Nat),   instLENat.le 3 m →     ∀ (E O : Finset Nat),       (∀ (x : Nat), SetLike.instMembership.mem E x → instLTNat.lt x (instHPow.hPow 2 m)) →         (∀ (y : Nat), SetLike.instMembership.mem O y → instLTNat.lt y (instHPow.hPow 2 m)) →           instLENat.le 2 E.card →             instLENat.le 2 O.card →               (∀ (x : Nat),                   SetLike.instMembership.mem E x →                     ∀ (y : Nat),                       SetLike.instMembership.mem O y →                         instLENat.le (AdditivePopcountKleitman.binWeight (instHAdd.hAdd x y)) 2) →                 instLENat.le (instHAdd.hAdd E.card O.card) (instHAdd.hAdd (instHMul.hMul 2 m) 2)",
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": "∀ (m : Nat),   instLENat.le 3 m →     ∀ (E O : Finset Nat),       (∀ (x : Nat), SetLike.instMembership.mem E x → instLTNat.lt x (instHPow.hPow 2 m)) →         (∀ (y : Nat), SetLike.instMembership.mem O y → instLTNat.lt y (instHPow.hPow 2 m)) →           instLENat.le 2 E.card →             instLENat.le 2 O.card →               (∀ (x : Nat),                   SetLike.instMembership.mem E x →                     ∀ (y : Nat),                       SetLike.instMembership.mem O y →                         instLENat.le (AdditivePopcountKleitman.binWeight (instHAdd.hAdd (instHAdd.hAdd x y) 1)) 2) →                 instLENat.le (instHAdd.hAdd E.card O.card) (instHAdd.hAdd (instHMul.hMul 2 m) 2)",
+      "AdditivePopcountKleitman.pop2_clique_card_le": "∀ (k : Nat),   instLENat.le 3 k →     ∀ (S : Finset Nat),       (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 k)) →         (∀ (a : Nat),             SetLike.instMembership.mem S a →               ∀ (b : Nat),                 SetLike.instMembership.mem S b →                   Ne a b → instLENat.le (AdditivePopcountKleitman.binWeight (instHAdd.hAdd a b)) 2) →           instLENat.le S.card (instHAdd.hAdd k 1)",
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": "∀ (m : Nat),   instLENat.le 4 m →     ∀ (O : Finset Nat),       (∀ (y : Nat), SetLike.instMembership.mem O y → instLTNat.lt y (instHPow.hPow 2 m)) →         (∀ (a : Nat),             SetLike.instMembership.mem O a →               ∀ (b : Nat),                 SetLike.instMembership.mem O b →                   Ne a b → instLENat.le (AdditivePopcountKleitman.binWeight (instHAdd.hAdd (instHAdd.hAdd a b) 1)) 3) →           instLENat.le O.card (instHAdd.hAdd m 4)"
+    },
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 11,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": "∀ (k : ℕ), 4 ≤ k → ∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) → AdditivePopcountKleitman.IsPop3SumClique S → S.card ≤ 2 * k",
+      "AdditivePopcountKleitman.sharpness_family": "∀ (k : ℕ), 4 ≤ k → ∃ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 2 * k",
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": "∃ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ 3) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 8",
+      "AdditivePopcountKleitman.carry_extremizer_k4": "∃ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ 4) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 8 ∧ ∃ x ∈ S, AdditivePopcountKleitman.binWeight x = 3",
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": "∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ 4) → AdditivePopcountKleitman.IsPop3SumClique S → S.card ≤ 8",
+      "AdditivePopcountKleitman.pop2_biclique_card_le": "∀ (m : ℕ), 3 ≤ m → ∀ (E O : Finset ℕ), (∀ x ∈ E, x < 2 ^ m) → (∀ y ∈ O, y < 2 ^ m) → 2 ≤ E.card → 2 ≤ O.card → (∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y) ≤ 2) → E.card + O.card ≤ 2 * m + 2",
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": "∀ (m : ℕ), 3 ≤ m → ∀ (E O : Finset ℕ), (∀ x ∈ E, x < 2 ^ m) → (∀ y ∈ O, y < 2 ^ m) → 2 ≤ E.card → 2 ≤ O.card → (∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y + 1) ≤ 2) → E.card + O.card ≤ 2 * m + 2",
+      "AdditivePopcountKleitman.pop2_clique_card_le": "∀ (k : ℕ), 3 ≤ k → ∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) → (∀ a ∈ S, ∀ b ∈ S, a ≠ b → AdditivePopcountKleitman.binWeight (a + b) ≤ 2) → S.card ≤ k + 1",
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": "∀ (m : ℕ), 4 ≤ m → ∀ (O : Finset ℕ), (∀ y ∈ O, y < 2 ^ m) → (∀ a ∈ O, ∀ b ∈ O, a ≠ b → AdditivePopcountKleitman.binWeight (a + b + 1) ≤ 3) → O.card ≤ m + 4"
+    },
+    "statement_sha256": {
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": "e22605e3b775c913d23206b5129343f137c5f62cb72273782a4ba075b8a52cd4",
+      "AdditivePopcountKleitman.sharpness_family": "2e0b47552a65a87c49f3aa9f7cef89038d21a0559767fa07c6b3089b5c696115",
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": "9e740c8400afbc7ac9ce8a528ab59a0f60ff6994e2283841fad6ddf8a7159f70",
+      "AdditivePopcountKleitman.carry_extremizer_k4": "ad3cb4b478d7d6142a24389da2fe0c02e476ecdac81a1b11e7b4c482dd834e20",
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": "3f96e74088035ecd6faa96bd4cba30c7f9669d8d6baca5757df805bffe29da21",
+      "AdditivePopcountKleitman.pop2_biclique_card_le": "2cbf4d195fce5a1154ce1a7603ec8f0f2315f640c011021e536c50672c9e654f",
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": "0e4ea33c85f1ce3e4896a65f5402a5fb658035529440856b35c54ac5cfb84c9c",
+      "AdditivePopcountKleitman.pop2_clique_card_le": "668026197914c8e0ff2113039382de3aac85d7e0e82b8e25dcbc911aab06fde9",
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": "4ab8024e7f95f5a1a140ba82fae54e8faba390cf557e22b3bf1c3aa1c029db24"
+    },
+    "binders": {
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": 5,
+      "AdditivePopcountKleitman.sharpness_family": 2,
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": 0,
+      "AdditivePopcountKleitman.carry_extremizer_k4": 0,
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": 3,
+      "AdditivePopcountKleitman.pop2_biclique_card_le": 9,
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": 9,
+      "AdditivePopcountKleitman.pop2_clique_card_le": 5,
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": 5
+    },
+    "nonvacuity": {
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": "∃ (k : ℕ) (_ : 4 ≤ k) (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ k) (_ : AdditivePopcountKleitman.IsPop3SumClique S), True",
+      "AdditivePopcountKleitman.sharpness_family": "∃ (k : ℕ) (_ : 4 ≤ k), True",
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": "True",
+      "AdditivePopcountKleitman.carry_extremizer_k4": "True",
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": "∃ (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ 4) (_ : AdditivePopcountKleitman.IsPop3SumClique S), True",
+      "AdditivePopcountKleitman.pop2_biclique_card_le": "∃ (m : ℕ) (_ : 3 ≤ m) (E : Finset ℕ) (O : Finset ℕ) (_ : ∀ x ∈ E, x < 2 ^ m) (_ : ∀ y ∈ O, y < 2 ^ m) (_ : 2 ≤ E.card) (_ : 2 ≤ O.card) (_ : ∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y) ≤ 2), True",
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": "∃ (m : ℕ) (_ : 3 ≤ m) (E : Finset ℕ) (O : Finset ℕ) (_ : ∀ x ∈ E, x < 2 ^ m) (_ : ∀ y ∈ O, y < 2 ^ m) (_ : 2 ≤ E.card) (_ : 2 ≤ O.card) (_ : ∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y + 1) ≤ 2), True",
+      "AdditivePopcountKleitman.pop2_clique_card_le": "∃ (k : ℕ) (_ : 3 ≤ k) (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ k) (_ : ∀ a ∈ S, ∀ b ∈ S, a ≠ b → AdditivePopcountKleitman.binWeight (a + b) ≤ 2), True",
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": "∃ (m : ℕ) (_ : 4 ≤ m) (O : Finset ℕ) (_ : ∀ y ∈ O, y < 2 ^ m) (_ : ∀ a ∈ O, ∀ b ∈ O, a ≠ b → AdditivePopcountKleitman.binWeight (a + b + 1) ≤ 3), True"
+    },
+    "witnesses": {
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": [
+        "AdditivePopcountKleitman.Sanity.additive_popcount_three_kleitman_nonvacuous"
+      ],
+      "AdditivePopcountKleitman.carry_extremizer_k4": [],
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": [],
+      "AdditivePopcountKleitman.pop2_biclique_card_le": [
+        "AdditivePopcountKleitman.Sanity.pop2_biclique_card_le_nonvacuous"
+      ],
+      "AdditivePopcountKleitman.pop2_clique_card_le": [
+        "AdditivePopcountKleitman.Sanity.pop2_clique_card_le_nonvacuous"
+      ],
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": [
+        "AdditivePopcountKleitman.Sanity.pop2_shifted_biclique_card_le_nonvacuous"
+      ],
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": [
+        "AdditivePopcountKleitman.Sanity.pop3_clique_card_le_eight_of_lt_sixteen_nonvacuous"
+      ],
+      "AdditivePopcountKleitman.sharpness_family": [
+        "AdditivePopcountKleitman.Sanity.sharpness_family_nonvacuous"
+      ],
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": [
+        "AdditivePopcountKleitman.Sanity.shifted_pop3_clique_card_le_nonvacuous"
+      ]
+    },
+    "surface": [
+      "AdditivePopcountKleitman.IsPop3SumClique",
+      "AdditivePopcountKleitman.binWeight"
+    ],
+    "domain_model_surface": [
+      "AdditivePopcountKleitman.IsPop3SumClique",
+      "AdditivePopcountKleitman.binWeight"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AdditivePopcountKleitman.binWeight"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.binWeight_neg",
+        "statement": "AdditivePopcountKleitman.binWeight 7 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.IsPop3SumClique"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.pop3_clique_card_le_eight_of_lt_sixteen_nonvacuous",
+        "statement": "∃ (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ 4) (_ : AdditivePopcountKleitman.IsPop3SumClique S), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.IsPop3SumClique"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.isPop3SumClique_pos",
+        "statement": "AdditivePopcountKleitman.IsPop3SumClique {0, 1, 2}"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "AdditivePopcountKleitman.Sanity.sharpness_family_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 4 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.binWeight"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.pop2_biclique_card_le_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 3 ≤ m) (E : Finset ℕ) (O : Finset ℕ) (_ : ∀ x ∈ E, x < 2 ^ m) (_ : ∀ y ∈ O, y < 2 ^ m) (_ : 2 ≤ E.card) (_ : 2 ≤ O.card) (_ : ∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y) ≤ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.binWeight"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.pop2_shifted_biclique_card_le_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 3 ≤ m) (E : Finset ℕ) (O : Finset ℕ) (_ : ∀ x ∈ E, x < 2 ^ m) (_ : ∀ y ∈ O, y < 2 ^ m) (_ : 2 ≤ E.card) (_ : 2 ≤ O.card) (_ : ∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y + 1) ≤ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.binWeight"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.pop2_clique_card_le_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 3 ≤ k) (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ k) (_ : ∀ a ∈ S, ∀ b ∈ S, a ≠ b → AdditivePopcountKleitman.binWeight (a + b) ≤ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.binWeight"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.shifted_pop3_clique_card_le_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 4 ≤ m) (O : Finset ℕ) (_ : ∀ y ∈ O, y < 2 ^ m) (_ : ∀ a ∈ O, ∀ b ∈ O, a ≠ b → AdditivePopcountKleitman.binWeight (a + b + 1) ≤ 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.binWeight"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.binWeight_pos",
+        "statement": "AdditivePopcountKleitman.binWeight 7 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AdditivePopcountKleitman.IsPop3SumClique"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.isPop3SumClique_neg",
+        "statement": "¬AdditivePopcountKleitman.IsPop3SumClique {0, 15}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AdditivePopcountKleitman.IsPop3SumClique"
+        ],
+        "name": "AdditivePopcountKleitman.Sanity.additive_popcount_three_kleitman_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 4 ≤ k) (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ k) (_ : AdditivePopcountKleitman.IsPop3SumClique S), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "AdditivePopcountKleitman.Sanity.binWeight_pos",
+        "AdditivePopcountKleitman.Sanity.isPop3SumClique_pos"
+      ],
+      "negative": [
+        "AdditivePopcountKleitman.Sanity.binWeight_neg",
+        "AdditivePopcountKleitman.Sanity.isPop3SumClique_neg"
+      ]
+    }
+  }
+}

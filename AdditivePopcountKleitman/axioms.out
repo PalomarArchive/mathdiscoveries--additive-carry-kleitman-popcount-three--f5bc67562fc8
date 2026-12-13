@@ -1,0 +1,51 @@
+AdditivePopcountKleitman.binWeight : ℕ → ℕ
+'AdditivePopcountKleitman.binWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.IsPop3SumClique : Finset ℕ → Prop
+'AdditivePopcountKleitman.IsPop3SumClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.additive_popcount_three_kleitman : ∀ (k : ℕ),
+  4 ≤ k → ∀ (S : Finset ℕ), (∀ x ∈ S, x < 2 ^ k) → AdditivePopcountKleitman.IsPop3SumClique S → S.card ≤ 2 * k
+'AdditivePopcountKleitman.additive_popcount_three_kleitman' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.sharpness_family : ∀ (k : ℕ),
+  4 ≤ k → ∃ S, (∀ x ∈ S, x < 2 ^ k) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 2 * k
+'AdditivePopcountKleitman.sharpness_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.cutoff_k3_exceeds_six : ∃ S,
+  (∀ x ∈ S, x < 2 ^ 3) ∧ AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 8
+'AdditivePopcountKleitman.cutoff_k3_exceeds_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.carry_extremizer_k4 : ∃ S,
+  (∀ x ∈ S, x < 2 ^ 4) ∧
+    AdditivePopcountKleitman.IsPop3SumClique S ∧ S.card = 8 ∧ ∃ x ∈ S, AdditivePopcountKleitman.binWeight x = 3
+'AdditivePopcountKleitman.carry_extremizer_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen : ∀ (S : Finset ℕ),
+  (∀ x ∈ S, x < 2 ^ 4) → AdditivePopcountKleitman.IsPop3SumClique S → S.card ≤ 8
+'AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+AdditivePopcountKleitman.pop2_biclique_card_le : ∀ (m : ℕ),
+  3 ≤ m →
+    ∀ (E O : Finset ℕ),
+      (∀ x ∈ E, x < 2 ^ m) →
+        (∀ y ∈ O, y < 2 ^ m) →
+          2 ≤ E.card →
+            2 ≤ O.card →
+              (∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y) ≤ 2) → E.card + O.card ≤ 2 * m + 2
+'AdditivePopcountKleitman.pop2_biclique_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.pop2_shifted_biclique_card_le : ∀ (m : ℕ),
+  3 ≤ m →
+    ∀ (E O : Finset ℕ),
+      (∀ x ∈ E, x < 2 ^ m) →
+        (∀ y ∈ O, y < 2 ^ m) →
+          2 ≤ E.card →
+            2 ≤ O.card →
+              (∀ x ∈ E, ∀ y ∈ O, AdditivePopcountKleitman.binWeight (x + y + 1) ≤ 2) → E.card + O.card ≤ 2 * m + 2
+'AdditivePopcountKleitman.pop2_shifted_biclique_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.pop2_clique_card_le : ∀ (k : ℕ),
+  3 ≤ k →
+    ∀ (S : Finset ℕ),
+      (∀ x ∈ S, x < 2 ^ k) → (∀ a ∈ S, ∀ b ∈ S, a ≠ b → AdditivePopcountKleitman.binWeight (a + b) ≤ 2) → S.card ≤ k + 1
+'AdditivePopcountKleitman.pop2_clique_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdditivePopcountKleitman.shifted_pop3_clique_card_le : ∀ (m : ℕ),
+  4 ≤ m →
+    ∀ (O : Finset ℕ),
+      (∀ y ∈ O, y < 2 ^ m) →
+        (∀ a ∈ O, ∀ b ∈ O, a ≠ b → AdditivePopcountKleitman.binWeight (a + b + 1) ≤ 3) → O.card ≤ m + 4
+'AdditivePopcountKleitman.shifted_pop3_clique_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]

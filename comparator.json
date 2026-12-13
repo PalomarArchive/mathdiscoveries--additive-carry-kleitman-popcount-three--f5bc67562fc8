@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AdditivePopcountKleitman.additive_popcount_three_kleitman",
+    "AdditivePopcountKleitman.sharpness_family",
+    "AdditivePopcountKleitman.cutoff_k3_exceeds_six",
+    "AdditivePopcountKleitman.carry_extremizer_k4",
+    "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen",
+    "AdditivePopcountKleitman.pop2_biclique_card_le",
+    "AdditivePopcountKleitman.pop2_shifted_biclique_card_le",
+    "AdditivePopcountKleitman.pop2_clique_card_le",
+    "AdditivePopcountKleitman.shifted_pop3_clique_card_le"
+  ]
+}
