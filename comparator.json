@@ -11,5 +11,11 @@
     "AdditivePopcountKleitman.pop2_shifted_biclique_card_le",
     "AdditivePopcountKleitman.pop2_clique_card_le",
     "AdditivePopcountKleitman.shifted_pop3_clique_card_le"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
   ]
 }
