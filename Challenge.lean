@@ -49,8 +49,10 @@ theorem sharpness_family (k : ℕ) (hk : 4 ≤ k) :
     ∃ S : Finset ℕ, (∀ x ∈ S, x < 2 ^ k) ∧ IsPop3SumClique S ∧ S.card = 2 * k := by
   sorry
 
-/-- Threshold sharpness at `k = 3`: `{0, 1, ..., 7}` is a popcount-`≤ 3` sum clique
-in `[0, 2^3)` of size `8 > 2 · 3`. -/
+/-- Threshold sharpness at `k = 3`: this compared existential statement asserts
+existence of an `8`-element popcount-`≤ 3` sum clique `S ⊆ [0, 2^3)` (which is
+uniquely `{0, 1, ..., 7}`, constructed internally from `Finset.range 8` in the
+proof), showing `8 > 2 · 3`. -/
 theorem cutoff_k3_exceeds_six :
     ∃ S : Finset ℕ, (∀ x ∈ S, x < 2 ^ 3) ∧ IsPop3SumClique S ∧ S.card = 8 := by
   sorry

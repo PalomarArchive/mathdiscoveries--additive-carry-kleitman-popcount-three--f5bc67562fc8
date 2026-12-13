@@ -39,8 +39,8 @@
     },
     {
       "path": "AdditivePopcountKleitman/receipt.json",
-      "source_sha256": "d69f30430f292f4d7c6d88fecc484e51a55529547803749b3f77018a8969d579",
-      "source_lines": 617,
+      "source_sha256": "580ae311b4263d40c9b0d544532278bddb8f118b3099c9a6ab129ffb5e150d37",
+      "source_lines": 615,
       "reader_sha256": "d27b5e6a57d64285a0512c78041f87bf7ce0a4b1005cc422f56fbafc0e554efa",
       "reader_lines": 492,
       "summary": "standalone reader metadata export"
@@ -54,6 +54,78 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "1fea484cc21b5ea498a28939170839baf9901cfb66ee8a233d3a6bad121e4117",
+      "source_lines": 103,
+      "reader_sha256": "1fea484cc21b5ea498a28939170839baf9901cfb66ee8a233d3a6bad121e4117",
+      "reader_lines": 103,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b0b0757f2c0462951c27f7bc9ca447237a88513f48ec192596caba3063e1b1e6",
+      "dossier_code_sha256": "b52e49a073a619643117ff312d53594cd6ab58013d753a0701e24b066ad05954",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "README.md",
       "source_sha256": "bc50aa9ac61774a2df025eed17516f1ae917b03e7b61410e8008e8d194274e66",
       "source_lines": 35,
@@ -63,9 +135,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "b3b10f9837e3d3d222f12bc7d1c0adc1e09beff5f861a0b170158ba4a4f91759",
+      "source_sha256": "e029ac6e83d65d66b582a32242c19533c17971f1ba82532bbf482db0144e2b0e",
       "source_lines": 182,
-      "reader_sha256": "b67824afe5d26338b9abed6ad346cf7b9e651d7c3c26c09d7cdd85323a191d32",
+      "reader_sha256": "28a903f2422e6baf2e6ab97118371fc8dac128d87ce4502f613b9466b42db633",
       "reader_lines": 182,
       "summary": "standalone reader metadata export"
     }

@@ -149,7 +149,7 @@ alignment:
       lean: "AdditivePopcountKleitman.cutoff_k3_exceeds_six"
       module: "Challenge"
       status: proved
-      note: "Threshold sharpness at k = 3: {0, 1, ..., 7} is a popcount-<= 3 sum clique in [0, 2^3) of size 8 > 6."
+      note: "Threshold sharpness at k = 3: the compared statement asserts existence of an 8-element popcount-<= 3 sum clique in [0, 2^3) (uniquely {0, 1, ..., 7}, constructed internally from Finset.range 8 in the proof), showing 8 > 6."
     - source: "C04 (Challenge.lean)"
       lean: "AdditivePopcountKleitman.carry_extremizer_k4"
       module: "Challenge"
