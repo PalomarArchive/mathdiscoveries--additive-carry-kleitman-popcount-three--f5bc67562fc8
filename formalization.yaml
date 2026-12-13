@@ -10,12 +10,13 @@ project:
     that binWeight(a + b) <= 3 for all distinct a, b in S under ordinary
     integer addition (including binary carries), |S| <= 2k; exact universal
     sharpness |S| = 2k for every k >= 4; threshold sharpness at k = 3
-    ({0, ..., 7} has size 8 > 6); a k = 4 carry-cancellation extremizer of
-    size 8 containing 7 (binWeight 7 = 3); the k = 4 pairing-involution base
-    case; coupled unshifted and shifted popcount-<= 2 bipartite cross-sum
-    bounds |E| + |O| <= 2m + 2 for E, O subseteq [0, 2^m) with |E| >= 2 and
-    |O| >= 2 (m >= 3); the popcount-<= 2 clique bound |S| <= k + 1 (k >= 3);
-    and the shifted popcount-<= 3 bound |O| <= m + 4 (m >= 4).
+    ({0, ..., 7} has size 8 > 6); existence of a k = 4 carry-cancellation
+    extremizer of size 8 with an element of binary weight 3; the k = 4
+    pairing-involution base case; coupled unshifted and shifted popcount-<= 2
+    bipartite cross-sum bounds |E| + |O| <= 2m + 2 for E, O subseteq
+    [0, 2^m) with |E| >= 2 and |O| >= 2 (m >= 3); the popcount-<= 2 clique
+    bound |S| <= k + 1 (k >= 3); and the shifted popcount-<= 3 bound
+    |O| <= m + 4 (m >= 4).
     https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three
   authors:
     - "Tyler B. Hughes"

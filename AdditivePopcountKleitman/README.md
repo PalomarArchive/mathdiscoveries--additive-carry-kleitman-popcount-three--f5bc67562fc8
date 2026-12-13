@@ -6,7 +6,7 @@ This library is a standalone, pure-kernel Lean 4 (`v4.35.0`) formalization for `
 - Main upper bound `|S| ≤ 2k` for every popcount-`≤ 3` sum clique `S ⊆ [0, 2^k)` (`k ≥ 4`, `additive_popcount_three_kleitman`).
 - Universal `2k` sharpness construction for all `k ≥ 4` (`sharpness_family`).
 - Threshold sharpness at `k = 3` (`{0, ..., 7}`, size `8 > 6`, `cutoff_k3_exceeds_six`).
-- Carry non-triviality witness at `k = 4` (`{0, 1, 2, 3, 4, 5, 7, 9}`, size `8` containing `7` of weight `3`, `carry_extremizer_k4`).
+- Carry non-triviality at `k = 4`: existence of a size-`8` popcount-`≤ 3` sum clique in `[0, 2^4)` with an element of weight `3` (`carry_extremizer_k4`; the compared statement is existence-only, and `{0, 1, 2, 3, 4, 5, 7, 9}`, which contains `7`, is the implementation's proof witness).
 - Base case `k = 4` (`pop3_clique_card_le_eight_of_lt_sixteen`), coupled unshifted and shifted popcount-`≤ 2` bipartite bounds (`pop2_biclique_card_le`, `pop2_shifted_biclique_card_le`), popcount-`≤ 2` clique bound (`pop2_clique_card_le`), and shifted popcount-`≤ 3` clique bound (`shifted_pop3_clique_card_le`).
 
 **Authorship & Review Notice:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
