@@ -32,9 +32,9 @@ sources:
   - title: "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three"
+    id: "https://doi.org/10.5281/zenodo.25190448"
     type: paper
-    location: "https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three"
+    location: "https://doi.org/10.5281/zenodo.25190448"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion catalog record (https://mathdiscoveries.org/results/additive-carry-kleitman-popcount-three). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
